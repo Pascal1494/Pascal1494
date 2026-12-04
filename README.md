@@ -9,6 +9,7 @@
 [![La Maison du Code](https://img.shields.io/badge/La_Maison_du_Code-lamaisonducode.fr-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lamaisonducode.fr)
 [![CoproPilot](https://img.shields.io/badge/CoproPilot-copro--pilot.fr-2563EB?style=for-the-badge&logo=rocket&logoColor=white)](https://copro-pilot.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pascal_Lucas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pascal-lucas-lamaisonducode/)
+[![Facebook](https://img.shields.io/badge/Facebook-La_Maison_du_Code-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/lamaisonducode/)
 [![Email](https://img.shields.io/badge/Contact-contact%40lamaisonducode.fr-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@lamaisonducode.fr)
 
 </div>
@@ -76,6 +77,7 @@ Mon atelier de développement web et d'ingénierie digitale basé près de Caen 
 - 🌐 **Site web :** [lamaisonducode.fr](https://lamaisonducode.fr)
 - 🏢 **SaaS Copropriété :** [copro-pilot.fr](https://copro-pilot.fr)
 - 💼 **LinkedIn :** [linkedin.com/in/pascal-lucas-lamaisonducode](https://www.linkedin.com/in/pascal-lucas-lamaisonducode/)
+- 📘 **Facebook :** [facebook.com/lamaisonducode](https://www.facebook.com/lamaisonducode/)
 - ✉️ **Email :** [contact@lamaisonducode.fr](mailto:contact@lamaisonducode.fr)
 
 <p align="left">
